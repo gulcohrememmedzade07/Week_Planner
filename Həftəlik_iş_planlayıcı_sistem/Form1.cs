@@ -45,11 +45,7 @@ namespace Həftəlik_iş_planlayıcı_sistem
                             priorities.Add(hisseler[3]);
                             times.Add(hisseler[4]);
                             doneList.Add(bool.Parse(hisseler[5]));
-
-                            if (hisseler[6].Length < 5)
-                                weeks.Add(GetBaseMonday(int.Parse(hisseler[6])));
-                            else
-                                weeks.Add(DateTime.Parse(hisseler[6]));
+                            weeks.Add(DateTime.Parse(hisseler[6]));
                         }
                     }
                 }
